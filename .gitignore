@@ -1,0 +1,17 @@
+
+# Maven
+target/
+
+# Java compiled files
+*.class
+
+# Logs
+*.log
+
+# Environment secrets
+.env
+application-local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
