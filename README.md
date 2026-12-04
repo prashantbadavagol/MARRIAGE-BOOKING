@@ -95,23 +95,21 @@ A manual database schema is also included at:
 
 `src/main/resources/schema.sql`
 
-## 8. How to Import and Run in Eclipse
+## How to Run in Eclipse
 
-1. Extract the MarriageHallBookingManagement ZIP file.
-2. Open Eclipse IDE.
-3. Select File → Import.
-4. Select Maven → Existing Maven Projects.
-5. Browse to the extracted project folder.
-6. Select `pom.xml` and click Finish.
-7. Wait for Maven dependencies to download.
-8. Open `application.properties`.
-9. Configure your MySQL username and password.
-10. Start MySQL Server.
-11. Right-click `MarriageHallBookingApplication.java`.
-12. Select Run As → Java Application.
-13. Open your browser and visit:
+1. Clone this repository.
 
-`http://localhost:8080`
+2. Open the project in Eclipse IDE.
+
+3. Configure the MySQL database.
+
+4. Set the `DB_PASSWORD` environment variable.
+
+5. Run the Spring Boot application.
+
+6. Open your browser and visit:
+
+   `http://localhost:8080`
 
 ## 9. Application Pages
 
