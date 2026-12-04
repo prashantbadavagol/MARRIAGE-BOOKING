@@ -145,19 +145,17 @@ https://marriage-hall-booking-production.up.railway.app/
 
 ## 12. Screenshots
 
-Add your actual application screenshots to the `screenshots` folder.
-
 ### Home Page
-![Home Page](screenshots/home-page.png)
+<img src="./screenshots/home-page.png" alt="Home Page" width="800">
 
 ### Booking Management Dashboard
-![Booking Dashboard](screenshots/booking-dashboard.png)
+<img src="./screenshots/booking-dashboard.png" alt="Booking Dashboard" width="800">
 
 ### Booking Records
-![Booking Records](screenshots/booking-records.png)
+<img src="./screenshots/booking-records.png" alt="Booking Records" width="800">
 
 ### Booking Reports
-![Booking Reports](screenshots/booking-reports.png)
+<img src="./screenshots/booking-reports.png" alt="Booking Reports" width="800">
 
 ## 13. Project Limitations
 
