@@ -146,16 +146,16 @@ https://marriage-hall-booking-production.up.railway.app/
 ## 12. Screenshots
 
 ### Home Page
-<img src="./screenshots/home-page.png" alt="Home Page" width="800">
+![Home Page](./screenshots/home-page.png)
 
 ### Booking Management Dashboard
-<img src="./screenshots/booking-dashboard.png" alt="Booking Dashboard" width="800">
+![Booking Dashboard](./screenshots/booking-dashboard.png)
 
 ### Booking Records
-<img src="./screenshots/booking-records.png" alt="Booking Records" width="800">
+![Booking Records](./screenshots/booking-records.png)
 
 ### Booking Reports
-<img src="./screenshots/booking-reports.png" alt="Booking Reports" width="800">
+![Booking Reports](./screenshots/booking-reports.png)
 
 ## 13. Project Limitations
 
