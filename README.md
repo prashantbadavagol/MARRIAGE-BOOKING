@@ -127,13 +127,72 @@ Home Page: http://localhost:8080/
 
 Booking Dashboard: http://localhost:8080/booking.html
 
-## 10. REST API
+## 10. REST API Endpoints
 
-Base URL:
+The Marriage Hall Booking Management System provides RESTful APIs for managing marriage hall bookings.
 
-`/api/v1/hall-bookings`
+**Base URL:**
 
-The REST API provides booking management operations for the application.
+`https://marriage-hall-booking-production.up.railway.app/api/v1/hall-bookings`
+
+| HTTP Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/v1/hall-bookings` | Create a new booking |
+| GET | `/api/v1/hall-bookings` | Retrieve all bookings |
+| GET | `/api/v1/hall-bookings/{id}` | Retrieve booking by ID |
+| PUT | `/api/v1/hall-bookings/{id}` | Update booking details |
+| DELETE | `/api/v1/hall-bookings/{id}` | Permanently delete a booking |
+| GET | `/api/v1/hall-bookings/reports/dates` | Generate date range report |
+| GET | `/api/v1/hall-bookings/reports/capacity` | Filter bookings by minimum capacity |
+| GET | `/api/v1/hall-bookings/reports/status` | Filter bookings by status |
+| GET | `/api/v1/hall-bookings/halls` | Retrieve available marriage halls |
+
+### API Request Examples
+
+**1. Create Booking**
+
+`POST /api/v1/hall-bookings`
+
+**2. View All Bookings**
+
+`GET /api/v1/hall-bookings`
+
+**3. Get Booking by ID**
+
+`GET /api/v1/hall-bookings/1`
+
+**4. Update Booking**
+
+`PUT /api/v1/hall-bookings/1`
+
+**5. Delete Booking**
+
+`DELETE /api/v1/hall-bookings/1`
+
+**6. Filter by Date Range**
+
+`GET /api/v1/hall-bookings/reports/dates?start=2027-01-01&end=2027-12-31`
+
+**7. Filter by Capacity**
+
+`GET /api/v1/hall-bookings/reports/capacity?minCapacity=100`
+
+**8. Filter by Status**
+
+`GET /api/v1/hall-bookings/reports/status?status=CANCELLED`
+
+**9. View Available Halls**
+
+`GET /api/v1/hall-bookings/halls`
+
+### API Response Information
+
+- POST returns HTTP 201 Created.
+- DELETE returns HTTP 204 No Content.
+- GET returns booking or hall information.
+- PUT returns the updated booking information.
+
+The APIs use JSON for booking request and response data. Booking creation and update requests use validation through Jakarta Bean Validation.
 
 ## 11. Live Demo
 
