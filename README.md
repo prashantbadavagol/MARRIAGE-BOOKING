@@ -84,7 +84,7 @@ Update the following properties with your MySQL credentials:
 
 ```properties
 spring.datasource.username=root
-spring.datasource.password=YOUR_MYSQL_PASSWORD
+spring.datasource.password=DB_PASSWORD
 ```
 
 Hibernate automatically creates or updates the database table using:
