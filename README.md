@@ -111,21 +111,7 @@ A manual database schema is also included at:
 
    `http://localhost:8080`
 
-## 9. Application Pages
-
-**Home Page**
-
-Displays the VIVAHA logo and wedding hall illustration.
-
-**Booking Management Dashboard**
-
-Provides booking creation, viewing, editing, cancellation and deletion features.
-
-Home Page: http://localhost:8080/
-
-Booking Dashboard: http://localhost:8080/booking.html
-
-## 10. REST API Endpoints
+## 8. REST API Endpoints
 
 The Marriage Hall Booking Management System provides RESTful APIs for managing marriage hall bookings.
 
@@ -192,7 +178,7 @@ The Marriage Hall Booking Management System provides RESTful APIs for managing m
 
 The APIs use JSON for booking request and response data. Booking creation and update requests use validation through Jakarta Bean Validation.
 
-## 11. Live Demo
+## 9. Live Demo
 
 The project is deployed on Railway.
 
@@ -221,7 +207,7 @@ https://marriage-hall-booking-production.up.railway.app/
 - Real payment processing is not included.
 - Sample hall names and prices are demonstration values.
 
-## 14. Author Details
+## 10. Author Details
 
 **Name:** Prashant Badavagol
 
