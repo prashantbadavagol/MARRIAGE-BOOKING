@@ -200,17 +200,19 @@ The project is deployed on Railway.
 
 https://marriage-hall-booking-production.up.railway.app/
 
+## Screenshots
+
 ### Home Page
-![Home Page](https://raw.githubusercontent.com/prashantbadavagol/MARRIAGE-BOOKING/master/screenshots/home-page.png)
+![Home Page](screenshots/home-page.png)
 
 ### Booking Management Dashboard
-![Booking Dashboard](https://raw.githubusercontent.com/prashantbadavagol/MARRIAGE-BOOKING/master/screenshots/booking-dashboard.png)
+![Booking Dashboard](screenshots/booking-dashboard.png)
 
 ### Booking Records
-![Booking Records](https://raw.githubusercontent.com/prashantbadavagol/MARRIAGE-BOOKING/master/screenshots/booking-records.png)
+![Booking Records](screenshots/booking-records.png)
 
 ### Booking Reports
-![Booking Reports](https://raw.githubusercontent.com/prashantbadavagol/MARRIAGE-BOOKING/master/screenshots/booking-reports.png)
+![Booking Reports](screenshots/booking-reports.png)
 
 ## 13. Project Limitations
 
