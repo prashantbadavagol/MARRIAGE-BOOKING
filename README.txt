@@ -1,10 +1,3 @@
-Deploy - https://marriage-hall-booking-production.up.railway.app/
-
-
-
-
-
-
 
 MARRIAGE HALL BOOKING MANAGEMENT SYSTEM - RUN IN ECLIPSE
 
