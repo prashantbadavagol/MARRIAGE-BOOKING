@@ -1,54 +1,177 @@
+# MARRIAGE HALL BOOKING MANAGEMENT SYSTEM
 
-MARRIAGE HALL BOOKING MANAGEMENT SYSTEM - RUN IN ECLIPSE
+## 1. Project Overview
 
-REQUIREMENTS
+The Marriage Hall Booking Management System is a web-based application developed using Java, Spring Boot and MySQL. It helps manage marriage hall reservations efficiently through a simple and user-friendly interface.
+
+The system allows users to add, view, edit, cancel and delete marriage hall bookings.
+
+## 2. Project Features
+
+- Add new marriage hall bookings.
+- View all booking records.
+- Edit existing booking details.
+- Cancel bookings with confirmation.
+- Permanently delete bookings with confirmation.
+- Five predefined marriage halls with fixed rent and capacity.
+- Automatically assign hall rent and capacity.
+- Validate event dates.
+- Prevent duplicate bookings for the same hall and date.
+- Generate booking reports.
+- Filter bookings by date range, capacity and status.
+
+## 3. Technologies Used
+
+**Frontend**
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
+
+**Backend**
+- Java
+- Spring Boot 3.4.2
+- Spring Data JPA
+- Hibernate
+
+**Database**
+- MySQL 8.x
+
+**Development Tools**
+- Eclipse IDE
+- Maven
+- MySQL Workbench
+- Git and GitHub
+
+## 4. System Requirements
+
 1. JDK 17 or later
-2. Eclipse IDE for Enterprise Java and Web Developers (or Eclipse with Spring Tools)
+2. Eclipse IDE with Spring Tools or Maven support
 3. MySQL Server 8.x
 4. Internet connection for Maven dependencies and Bootstrap CDN
 
-IMPORT INTO ECLIPSE
-1. Extract MarriageHallBookingManagement.zip.
-2. Open Eclipse -> File -> Import -> Maven -> Existing Maven Projects.
-3. Browse to the extracted MarriageHallBookingManagement folder.
-4. Select pom.xml and click Finish. Wait for Maven dependencies to download.
-5. Open src/main/resources/application.properties.
-6. Change spring.datasource.password=YOUR_MYSQL_PASSWORD to your actual MySQL root password.
-   If your MySQL username is not root, change spring.datasource.username too.
-7. Start MySQL Server.
-8. Right-click MarriageHallBookingApplication.java -> Run As -> Java Application
-   (or Run As -> Spring Boot App if Spring Tools is installed).
-9. Open http://localhost:8080 in your browser.
+## 5. Sample Marriage Halls and Prices
 
-PAGES
-Page 1: http://localhost:8080/ (home page with VIVAHA logo and wedding hall illustration)
-Page 2: http://localhost:8080/booking.html (booking management dashboard)
+| Hall Name | Capacity | Rent |
+|---|---:|---:|
+| Royal Palace Convention Hall | 500 | ₹85,000 |
+| Grand Lotus Wedding Hall | 350 | ₹65,000 |
+| Maharaja Banquet Hall | 250 | ₹50,000 |
+| Green Garden Function Hall | 180 | ₹35,000 |
+| Sree Lakshmi Kalyana Mantapa | 120 | ₹25,000 |
 
-FEATURES
-- Add, view, edit, cancel and permanently delete bookings.
-- Confirmation popup appears before cancel and delete.
-- Cancel changes status to CANCELLED and keeps the record.
-- Delete permanently removes the record after confirmation.
-- Five sample halls with fixed rent and capacity. Selecting a hall automatically fills both.
-- All halls have capacity above 50.
+## 6. Booking Validation Rules
+
 - Event date must be in the future.
-- Same hall cannot be booked twice for the same date unless the earlier booking is CANCELLED.
-- Reports by date range, minimum capacity and status.
-- REST API under /api/v1/hall-bookings.
+- Hall capacity must be above 50.
+- Rent and capacity are assigned automatically by the backend.
+- The same hall cannot be booked twice for the same date.
+- A cancelled booking does not prevent a new booking for that date.
+- Cancellation preserves the booking record.
+- Permanent deletion removes the booking record.
 
-SAMPLE HALLS AND PRICES
-Royal Palace Convention Hall - capacity 500 - Rs. 85,000
-Grand Lotus Wedding Hall - capacity 350 - Rs. 65,000
-Maharaja Banquet Hall - capacity 250 - Rs. 50,000
-Green Garden Function Hall - capacity 180 - Rs. 35,000
-Sree Lakshmi Kalyana Mantapa - capacity 120 - Rs. 25,000
+## 7. Database Configuration
 
-DATABASE
-The app connects to MySQL database marriage_hall_db. The JDBC URL creates the database if it does not exist.
-Hibernate creates/updates the MarriageHallBookings table on startup (ddl-auto=update).
-A matching manual schema is included at src/main/resources/schema.sql.
+Database Name: `marriage_hall_db`
 
-IMPORTANT
-- The rent and capacity are assigned by the backend based on the selected hall. They are not free-text fields.
-- The sample hall names and prices are demo values. Edit the hallCatalog map in MarriageHallServiceImpl.java to change them.
-- This is a local mini-project demo; it does not include authentication or real payment processing.
+Database: MySQL 8.x
+
+Configuration file:
+
+`src/main/resources/application.properties`
+
+Update the following properties with your MySQL credentials:
+
+```properties
+spring.datasource.username=root
+spring.datasource.password=YOUR_MYSQL_PASSWORD
+```
+
+Hibernate automatically creates or updates the database table using:
+
+`spring.jpa.hibernate.ddl-auto=update`
+
+A manual database schema is also included at:
+
+`src/main/resources/schema.sql`
+
+## 8. How to Import and Run in Eclipse
+
+1. Extract the MarriageHallBookingManagement ZIP file.
+2. Open Eclipse IDE.
+3. Select File → Import.
+4. Select Maven → Existing Maven Projects.
+5. Browse to the extracted project folder.
+6. Select `pom.xml` and click Finish.
+7. Wait for Maven dependencies to download.
+8. Open `application.properties`.
+9. Configure your MySQL username and password.
+10. Start MySQL Server.
+11. Right-click `MarriageHallBookingApplication.java`.
+12. Select Run As → Java Application.
+13. Open your browser and visit:
+
+`http://localhost:8080`
+
+## 9. Application Pages
+
+**Home Page**
+
+Displays the VIVAHA logo and wedding hall illustration.
+
+**Booking Management Dashboard**
+
+Provides booking creation, viewing, editing, cancellation and deletion features.
+
+Home Page: http://localhost:8080/
+
+Booking Dashboard: http://localhost:8080/booking.html
+
+## 10. REST API
+
+Base URL:
+
+`/api/v1/hall-bookings`
+
+The REST API provides booking management operations for the application.
+
+## 11. Live Demo
+
+The project is deployed on Railway.
+
+**Live Application:**
+
+https://marriage-hall-booking-production.up.railway.app/
+
+## 12. Screenshots
+
+Add your actual application screenshots to the `screenshots` folder.
+
+### Home Page
+![Home Page](screenshots/home-page.png)
+
+### Booking Management Dashboard
+![Booking Dashboard](screenshots/booking-dashboard.png)
+
+### Booking Records
+![Booking Records](screenshots/booking-records.png)
+
+### Booking Reports
+![Booking Reports](screenshots/booking-reports.png)
+
+## 13. Project Limitations
+
+- This is a local mini-project demonstration with a Railway deployment.
+- User authentication is not included.
+- Real payment processing is not included.
+- Sample hall names and prices are demonstration values.
+
+## 14. Author Details
+
+**Name:** Akshay Sanganagouda Patil
+
+**College:** Alva's Institute of Engineering and Technology
+
+**Department:** Computer Science and Engineering
+
+**Project Title:** Marriage Hall Booking Management System
