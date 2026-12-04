@@ -168,7 +168,7 @@ Add your actual application screenshots to the `screenshots` folder.
 
 ## 14. Author Details
 
-**Name:** Akshay Sanganagouda Patil
+**Name:** Prashant Badavagol
 
 **College:** Alva's Institute of Engineering and Technology
 
