@@ -184,7 +184,7 @@ The project is deployed on Railway.
 
 **Live Application:**
 
-https://marriage-hall-booking-production.up.railway.app/
+ https://marriage-booking-production.up.railway.app/
 
 ## Screenshots
 
